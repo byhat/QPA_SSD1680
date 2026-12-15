@@ -1,0 +1,35 @@
+{
+    "spi": {
+        "device": "/dev/spidev1.1",
+        "speed": 4000000
+    },
+    "gpio": {
+        "dc": 22,
+        "rst": 18,
+        "busy": 16
+    },
+    "panel": {
+        "variant": "v4",
+        "rotation": 90,
+        "threshold": 128,
+        "busyTimeoutMs": 15000,
+        "refresh": {
+            "mode": "auto",
+            "fullRefreshAfter": 10,
+            "fullRefreshArea": 0.5
+        },
+        "sleepOnExit": true
+    },
+    "fonts": {
+        "dir": "/usr/share/fonts/truetype/dejavu"
+    },
+    "mouse": {
+        "enabled": true,
+        "showCursor": true,
+        "device": "auto"
+    },
+    "keyboard": {
+        "enabled": true,
+        "device": "auto"
+    }
+}
